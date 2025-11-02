@@ -1,2 +1,0 @@
-# GDala5
-GIFs
